@@ -5,22 +5,7 @@
 
 <h3 align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></h3
 
-<p align="center">
-  <a href="https://github.com/c0ldstart/mopper/stargazers"><img src="https://img.shields.io/github/stars/c0ldstart/mopper?style=for-the-badge&logo=github" alt="GitHub stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="License: MIT"></a>
-  <a href="plugins/mopper/plugin.json"><img src="https://img.shields.io/badge/version-0.1.0-orange?style=for-the-badge" alt="Version 0.1.0"></a>
-  <img src="https://img.shields.io/badge/status-testing-red?style=for-the-badge" alt="Status: testing">
-  <img src="https://img.shields.io/badge/dependencies-none-brightgreen?style=for-the-badge" alt="No dependencies">
-  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge" alt="PRs welcome">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="Codex">
-  <img src="https://img.shields.io/badge/Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
-  <img src="https://img.shields.io/badge/Gemini_CLI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini CLI">
-  <img src="https://img.shields.io/badge/Windsurf-0B100F?style=for-the-badge&logo=codeium&logoColor=white" alt="Windsurf">
-  <img src="https://img.shields.io/badge/Cline-000000?style=for-the-badge&logo=cline&logoColor=white" alt="Cline">
-  <img src="https://img.shields.io/badge/Aider-14B014?style=for-the-badge&logoColor=white" alt="Aider">
-</p>
+<p align="center"><a href="https://github.com/c0ldstart/mopper/stargazers"><img src="https://img.shields.io/github/stars/c0ldstart/mopper?style=flat&logo=github" alt="GitHub stars"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="License: MIT"></a> <a href="plugins/mopper/plugin.json"><img src="https://img.shields.io/badge/version-0.1.0-orange?style=flat" alt="Version 0.1.0"></a> <img src="https://img.shields.io/badge/status-testing-red?style=flat" alt="Status: testing"> <img src="https://img.shields.io/badge/dependencies-none-brightgreen?style=flat" alt="No dependencies"> <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs welcome"> <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/Codex-10A37F?style=flat&logo=openai&logoColor=white" alt="Codex"> <img src="https://img.shields.io/badge/Copilot-24292F?style=flat&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"> <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Cursor"> <img src="https://img.shields.io/badge/Gemini_CLI-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini CLI"> <img src="https://img.shields.io/badge/Windsurf-0B100F?style=flat&logo=codeium&logoColor=white" alt="Windsurf"> <img src="https://img.shields.io/badge/Cline-000000?style=flat&logo=cline&logoColor=white" alt="Cline"> <img src="https://img.shields.io/badge/Aider-14B014?style=flat&logoColor=white" alt="Aider"></p>
 
 ## 
 
