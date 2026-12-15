@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="assets/mopper-logo.png" alt="mopper logo" width="120">
+  <img src="assets/mopper-logo.png" alt="mopper logo" width="200">
 </p>
 <h1 align="center">Mopper</h1>
-# Mopper
 
-Meet Mopper, the codebase's least forgiving janitor. It mops up dead code, takes out the trash, and leaves your project cleaner than it found it.
+<p align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></p
 
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
 
