@@ -8,8 +8,8 @@
 <div align="center">
  
  [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
- [![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-orange?style=flat)](plugins/mopper/plugin.json)  !
- [Status: testing](https://img.shields.io/badge/status-testing-red?style=flat) 
+ [![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-orange?style=flat)](plugins/mopper/plugin.json) 
+ [![Status: testing](https://img.shields.io/badge/status-testing-red?style=flat)] 
  </div>
 
 ## 
