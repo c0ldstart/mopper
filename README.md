@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="assets/mopper-logo.png" alt="mopper logo" width="160">
+  <img src="assets/mopper-logo.png" alt="mopper logo" width="120">
 </p>
-
+<h1 align="center">#mopper</h1>
 # Mopper
 
 Meet Mopper, the codebase's least forgiving janitor. It mops up dead code, takes out the trash, and leaves your project cleaner than it found it.
