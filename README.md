@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Mopper</h1>
 
-<h3 align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></h3
+<p align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></p
 
 ##
 
