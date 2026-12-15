@@ -5,6 +5,18 @@
 
 <h3 align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></h3
 
+<p align="center">
+  <a href="https://github.com/c0ldstart/mopper/stargazers"><img src="https://img.shields.io/github/stars/c0ldstart/mopper?style=for-the-badge&logo=github" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="License: MIT"></a>
+  <a href="plugins/mopper/plugin.json"><img src="https://img.shields.io/badge/version-0.1.0-orange?style=for-the-badge" alt="Version 0.1.0"></a>
+  <img src="https://img.shields.io/badge/status-testing-red?style=for-the-badge" alt="Status: testing">
+  <img src="https://img.shields.io/badge/dependencies-none-brightgreen?style=for-the-badge" alt="No dependencies">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge" alt="PRs welcome">
+  <img src="https://img.shields.io/badge/agents-Claude%20%7C%20Codex%20%7C%20Copilot%20%7C%20Cursor%20%7C%20Gemini%20%7C%20Windsurf%20%7C%20Cline%20%7C%20Aider-8A2BE2?style=for-the-badge" alt="Works with Claude, Codex, Copilot, Cursor, Gemini CLI, Windsurf, Cline, Aider">
+</p>
+
+## 
+
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
 
 
