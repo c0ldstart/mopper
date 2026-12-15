@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/mopper-logo.png" alt="mopper logo" width="200">
+  <img src="assets/mopper-new.png" alt="mopper logo" width="200">
 </p>
 <h1 align="center">Mopper</h1>
 
