@@ -4,9 +4,8 @@ Meet MOPPER. Your codebase's least forgiving janitor. It finds dead code, takes 
 
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
 
-[github.com/c0ldstart/mopper](https://github.com/c0ldstart/mopper)
 
-> **Testing stage.** Mopper deletes code. Read [docs/DISCLAIMER.md](docs/DISCLAIMER.md) before you run it. The authors are not responsible for code it deletes or changes, whether or not that was intended.
+> **Testing stage.** [DISCLAIMER](docs/DISCLAIMER.md) before you run it. The authors are not responsible for code it deletes or changes, whether or not that was intended.
 
 ## Contents
 
