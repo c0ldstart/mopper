@@ -1,4 +1,8 @@
-# mopper
+<p align="center">
+  <img src="assets/mopper-logo.png" alt="mopper logo" width="160">
+</p>
+
+# Mopper
 
 Meet Mopper, the codebase's least forgiving janitor. It mops up dead code, takes out the trash, and leaves your project cleaner than it found it.
 
