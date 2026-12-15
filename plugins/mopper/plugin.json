@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mopper",
+  "version": "0.1.0",
+  "description": "Meet MOPPER. Your codebase's least forgiving janitor. It finds dead code, takes out the trash, and leaves your project cleaner than it found it."
+}

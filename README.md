@@ -1,9 +1,12 @@
 # mopper
-![Agent skill](https://img.shields.io/badge/agent-skill-blueviolet)
 
-Meet Mopper, the codebase's least forgiving janitor. It finds dead code, takes out the trash, and leaves your project cleaner than it found it.
+Meet MOPPER. Your codebase's least forgiving janitor. It finds dead code, takes out the trash, and leaves your project cleaner than it found it.
 
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
+
+[github.com/c0ldstart/mopper](https://github.com/c0ldstart/mopper)
+
+> **Testing stage.** Mopper deletes code. Read [docs/DISCLAIMER.md](docs/DISCLAIMER.md) before you run it. The authors are not responsible for code it deletes or changes, whether or not that was intended.
 
 ## Contents
 
@@ -20,6 +23,7 @@ Mopper is an agent skill for cleaning up code that AI coding agents leave behind
 - [Repository layout](#repository-layout)
 - [Development](#development)
 - [Status and limitations](#status-and-limitations)
+- [Documentation](#documentation)
 - [License](#license)
 
 ## Why it exists
@@ -189,9 +193,14 @@ Agents without a skill system read the same instructions from their rules file, 
 ## Repository layout
 
 ```
-mopper/
+├── LICENSE                           MIT license
 ├── README.md                         This file
+├── CONTRIBUTING.md                   How to change mopper safely
 ├── .gitignore
+├── docs/
+│   ├── USAGE.md                      How to run mopper and read its reports
+│   ├── ARCHITECTURE.md               How the parts fit together
+│   └── DISCLAIMER.md                 Testing-stage notice and limits of responsibility
 ├── scripts/
 │   └── build_adapters.py             Generates dist/ and the plugin skill copy
 ├── skills/
@@ -246,12 +255,22 @@ Keep these rules when editing:
 
 ## Status and limitations
 
-- Mopper has not yet been tested end to end in each supported agent. Check the install and a `mopper report` run in each one you use.
+- Mopper has not yet been tested enough end to end in each supported agent. Check the install and a `mopper report` run in each one you use.
 - The `npx skills add` command follows the format used by other skills. Confirm it works for this repo before relying on it.
 - Mopper depends on the project's own tools. A repo with no tests, no linter, or no type checker gets fewer removals and a weaker report.
 - Detectors have false positives and false negatives. Mopper checks each candidate, but a person should review anything listed under "Probably dead" or "Left alone".
 - Mopper does not restructure code. It will not merge modules, collapse abstractions, or rename things.
 
+## Documentation
+
+- [DISCLAIMER](docs/DISCLAIMER.md): testing-stage notice, your responsibilities, and limits of liability.
+- [USAGE](docs/USAGE.md): how to run mopper, read its reports, and revert a pass.
+- [ARCHITECTURE](docs/ARCHITECTURE.md): how the source, build script, and generated files fit together.
+
+
+## Contribute to Mopper 
+
+- [CONTRIBUTING](CONTRIBUTING.md): how to change mopper safely.
 ## License
 
-[MITLICENSE](MITLICENSE.md)
+Mopper is released under the [MIT License](LICENSE.md). It is provided "AS IS", without warranty. See [docs/DISCLAIMER.md](docs/DISCLAIMER.md) for what that means in practice.

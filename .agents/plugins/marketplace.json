@@ -1,0 +1,20 @@
+{
+  "name": "mopper",
+  "interface": {
+    "displayName": "Mopper"
+  },
+  "plugins": [
+    {
+      "name": "mopper",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mopper"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Code Quality"
+    }
+  ]
+}
