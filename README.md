@@ -7,11 +7,8 @@
 
 <div align="center">
  
-| | | | |
-|:---:|:---:|:---:|:---:|
 | [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE) | [![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-orange?style=flat)](plugins/mopper/plugin.json) | ![Status: testing](https://img.shields.io/badge/status-testing-red?style=flat) | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white) |
 | ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat&logo=openai&logoColor=white) | ![GitHub Copilot](https://img.shields.io/badge/Copilot-24292F?style=flat&logo=githubcopilot&logoColor=white) | ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white) | ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-8E75B2?style=flat&logo=googlegemini&logoColor=white) |
-| ![Windsurf](https://img.shields.io/badge/Windsurf-0B100F?style=flat&logo=codeium&logoColor=white) | ![Cline](https://img.shields.io/badge/Cline-000000?style=flat&logo=cline&logoColor=white) | ![Aider](https://img.shields.io/badge/Aider-14B014?style=flat&logoColor=white) | |
  
 </div>
 
