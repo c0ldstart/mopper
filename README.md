@@ -1,6 +1,6 @@
 # mopper
 
-Meet MOPPER. Your codebase's least forgiving janitor. It finds dead code, takes out the trash, and leaves your project cleaner than it found it.
+Meet Mopper, the codebase's least forgiving janitor. It finds dead code, takes out the trash, and leaves your project cleaner than it found it.
 
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
 
