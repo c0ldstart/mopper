@@ -5,13 +5,15 @@
 
 <h3 align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></h3
 
-<div align="center">
-
-  [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-  [![Version: 0.1.0](https://img.shields.io/badge/Version-0.1.0-orange.svg)](plugins/mopper/plugin.json)
-  ![Status: Testing](https://img.shields.io/badge/Status-Testing-red.svg)
-
-</div>
+<p align="center" style="white-space: nowrap;">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
+  </a>
+  <a href="plugins/mopper/plugin.json">
+    <img src="https://img.shields.io/badge/Version-0.1.0-orange.svg" alt="Version: 0.1.0">
+  </a>
+  <img src="https://img.shields.io/badge/Status-Testing-red.svg" alt="Status: Testing">
+</p>
 
 ## 
 
