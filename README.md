@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Mopper</h1>
 
-<p align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></p
+<h3 align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></h3
 
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
 
