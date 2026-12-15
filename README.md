@@ -6,11 +6,12 @@
 <h3 align="center"><em>Finds the dead code. Proves it's dead. Then he mops.</em></h3
 
 <div align="center">
- 
- [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat)](LICENSE)
- [![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-orange?style=flat)](plugins/mopper/plugin.json) 
- [![Status: testing](https://img.shields.io/badge/status-testing-red?style=flat)] 
- </div>
+
+  [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+  [![Version: 0.1.0](https://img.shields.io/badge/Version-0.1.0-orange.svg)](plugins/mopper/plugin.json)
+  ![Status: Testing](https://img.shields.io/badge/Status-Testing-red.svg)
+
+</div>
 
 ## 
 
