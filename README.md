@@ -17,7 +17,7 @@
 
 ## 
 
-Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
+Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with coding agents such as Claude Code, Codex, Cursor and other agents, from one shared set of instructions.
 
 
 > **Testing stage.** Read [DISCLAIMER](docs/DISCLAIMER.md) before you run it. The author is not responsible for code it deletes or changes, whether or not that was intended.
