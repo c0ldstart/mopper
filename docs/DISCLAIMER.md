@@ -1,6 +1,6 @@
 # Disclaimer
 
-**Mopper is experimental software in a testing stage. It deletes code. Read this before you run it.**
+**Mopper is experimental agentic skill in a testing stage. It deletes code. Read this before you run it.**
 
 ## What mopper can do wrong
 
