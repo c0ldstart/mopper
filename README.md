@@ -9,11 +9,9 @@
 
 <p align="center">
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
-  </a>
-  <a href="plugins/mopper/plugin.json">
-    <img src="https://img.shields.io/badge/Version-0.1.0-orange.svg" alt="Version 0.1.0">
-  </a>
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg">
+   <a href="plugins/mopper/plugin.json">
+    <img src="https://img.shields.io/badge/Version-0.1.0-green.svg" alt="Version 0.1.0">
   <img src="https://img.shields.io/badge/Status-Testing-red.svg" alt="Status: Testing">
 </p>
 
@@ -22,7 +20,7 @@
 Mopper is an agent skill for cleaning up code that AI coding agents leave behind: helpers nothing calls, duplicate functions, stubs that were never finished, debug prints, commented-out attempts, and dependencies nothing imports. It works with Claude and with other coding agents, from one shared set of instructions.
 
 
-> **Testing stage.** Read [DISCLAIMER](docs/DISCLAIMER.md) before you run it. The authors are not responsible for code it deletes or changes, whether or not that was intended.
+> **Testing stage.** Read [DISCLAIMER](docs/DISCLAIMER.md) before you run it. The author is not responsible for code it deletes or changes, whether or not that was intended.
 
 ## Contents
 
