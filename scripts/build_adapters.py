@@ -21,6 +21,54 @@ DESCRIPTION = (
 )
 
 
+def ensure_inside(root: Path, path: Path) -> None:
+    """Reject paths outside root or any symlink in the path chain."""
+    root = root.resolve(strict=True)
+    path = path.absolute()
+
+    try:
+        path.relative_to(root)
+    except ValueError:
+        raise ValueError(f"Refusing path outside repository: {path}")
+
+    current = root
+    relative = path.relative_to(root)
+    for part in relative.parts:
+        current = current / part
+        if current.is_symlink():
+            raise ValueError(f"Refusing symlink path: {current}")
+
+    if path.exists() or path.is_symlink():
+        resolved = path.resolve(strict=False)
+        try:
+            resolved.relative_to(root)
+        except ValueError:
+            raise ValueError(f"Refusing path that resolves outside repository: {path}")
+
+
+def ensure_no_symlinks(root: Path) -> None:
+    """Reject symlinks anywhere in a source or generated tree."""
+    import os
+
+    ensure_inside(ROOT, root)
+    if not root.is_dir():
+        return
+    for dirpath, dirnames, filenames in os.walk(root, followlinks=False):
+        base = Path(dirpath)
+        for name in (*dirnames, *filenames):
+            candidate = base / name
+            if candidate.is_symlink():
+                raise ValueError(f"Refusing symlink in build tree: {candidate}")
+
+
+def remove_tree_safely(path: Path) -> None:
+    ensure_inside(ROOT, path)
+    if path.exists():
+        if path.is_symlink():
+            raise ValueError(f"Refusing to remove symlink: {path}")
+        shutil.rmtree(path)
+
+
 def strip_frontmatter(text: str) -> str:
     return re.sub(r"\A---\n.*?\n---\n", "", text, count=1, flags=re.S)
 
@@ -47,6 +95,10 @@ def inline(skill: str, modes: dict) -> str:
 
 
 def main():
+    ensure_inside(ROOT, SKILL_DIR)
+    ensure_no_symlinks(SKILL_DIR)
+    ensure_inside(ROOT, DIST)
+
     raw = (SKILL_DIR / "SKILL.md").read_text()
     skill = strip_frontmatter(raw).strip()
     modes = {m: (SKILL_DIR / "modes" / f"{m}.md").read_text() for m in MODES}
@@ -79,13 +131,17 @@ def main():
 
     for rel, content in targets.items():
         out = DIST / rel
+        ensure_inside(ROOT, out)
         out.parent.mkdir(parents=True, exist_ok=True)
+        ensure_inside(ROOT, out)
         out.write_text(content)
         print(f"wrote {out.relative_to(ROOT)}")
 
     plugin_skill = ROOT / "plugins" / "mopper" / "skills" / "mopper"
-    if plugin_skill.exists():
-        shutil.rmtree(plugin_skill)
+    ensure_inside(ROOT, plugin_skill.parent)
+    ensure_inside(ROOT, plugin_skill)
+    remove_tree_safely(plugin_skill)
+    ensure_inside(ROOT, plugin_skill.parent)
     shutil.copytree(SKILL_DIR, plugin_skill)
     print(f"mirrored {SKILL_DIR.relative_to(ROOT)} -> {plugin_skill.relative_to(ROOT)}")
 
