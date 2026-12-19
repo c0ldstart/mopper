@@ -287,4 +287,4 @@ Keep these rules when editing:
 - [CONTRIBUTING](CONTRIBUTING.md): how to change mopper safely.
 ## License
 
-Mopper is released under the [MIT License](LICENSE.md). It is provided "AS IS", without warranty. See [docs/DISCLAIMER.md](docs/DISCLAIMER.md) for what that means in practice.
+Mopper is released under the [MIT License](LICENSE.md). It is provided "AS IS", without warranty. See [DISCLAIMER](docs/DISCLAIMER.md) for what that means in practice.
